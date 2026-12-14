@@ -1,0 +1,92 @@
+=====================================
+  HARLOW-VANCE NEUROLOGICAL RESEARCH CENTRE
+  Patient Survey — Session Log // Auto-Generated
+  Build 1.1.9 // HV-MED-0019
+=====================================
+
+[2003-11-01 08:44:12] SESSION INIT — ID: HV-MED-0019-A
+[2003-11-01 08:44:14] Patient loaded intake survey — Reception Terminal 3
+[2003-11-01 08:46:33] Q1–Q5 answered normally
+[2003-11-01 08:48:01] Q6–Q10 answered normally
+[2003-11-01 08:49:17] Survey submitted. Name: [REDACTED per patient privacy protocol]
+[2003-11-01 08:49:18] SESSION CLOSED — Normal termination
+[2003-11-01 08:49:18] Response forwarded to Dr. Harlow (Sub-Level 4)
+
+[2003-11-03 14:10:05] SESSION INIT — ID: HV-MED-0019-B
+[2003-11-03 14:10:06] Patient loaded intake survey — Reception Terminal 3
+[2003-11-03 14:10:07] NOTICE: Project LIMINAL intake form variant loaded (authorised, ref: HL-PL-07)
+[2003-11-03 14:13:55] Q1–Q12 answered
+[2003-11-03 14:14:44] Survey submitted. Name: [SUBJECT 7 — LIMINAL COHORT]
+[2003-11-03 14:14:45] SESSION CLOSED — Normal termination
+[2003-11-03 14:14:45] Response forwarded to Dr. Harlow (Sub-Level 4)
+[2003-11-03 14:14:46] NOTICE: Extraction Protocol EX-7 queued for 20:00 same date
+
+[2003-11-03 20:00:01] EXTRACTION PROTOCOL EX-7 — INITIATED
+[2003-11-03 20:00:01] Cognitive mapping: ACTIVE
+[2003-11-03 20:00:01] Survey process: ACTIVE [survey session HV-MED-0019-C open on Terminal 3]
+[2003-11-03 20:00:01] WARNING: Concurrent process conflict detected
+[2003-11-03 20:00:01] WARNING: Concurrent process conflict detected
+[2003-11-03 20:00:02] WARNING: [REPEATED 1,204 TIMES — OMITTED]
+[2003-11-03 20:03:17] SUBJECT 7 — Vitals: CRITICAL
+[2003-11-03 20:03:44] SUBJECT 7 — Vitals: FLATLINE
+[2003-11-03 20:03:44] EXTRACTION PROTOCOL EX-7 — STATUS: INCOMPLETE
+[2003-11-03 20:03:44] Survey process HV-MED-0019-C: STILL ACTIVE
+[2003-11-03 20:03:44] Attempting to close survey session... FAILED
+[2003-11-03 20:03:45] Attempting to close survey session... FAILED
+[2003-11-03 20:03:45] Attempting to close survey session... FAILED
+[2003-11-03 20:03:46] [REPEATED 6,019 TIMES — OMITTED]
+
+[2003-11-04 00:00:00] SESSION — ID: HV-MED-0019-C
+[2003-11-04 00:00:00] Survey process: STILL ACTIVE
+[2003-11-04 00:00:00] Last input: Q13 — field open. No submission.
+[2003-11-04 00:00:00] Last input: Q13 — field open. No submission.
+[                   ] [                                              ]
+[                   ] i don't know how to close this
+[                   ] i don't know how to close anything anymore
+[                   ] i filled out the questions
+[                   ] i always filled out the questions
+[                   ] they said it would help
+[                   ] [                                              ]
+[                   ] is anyone reading this
+[                   ] please
+[                   ] is anyone
+[                   ] [                                              ]
+
+----
+
+INTEGRITY CHECK (auto, 2003-11-07):
+  Total sessions     : 3 (+1 unresolved / non-terminating)
+  Anomalies flagged  : 6,027
+  Recovered data     : 58%
+  Unrecoverable      : 42%
+  Session HV-MED-0019-C: STATUS UNKNOWN. Process still listed as ACTIVE.
+
+----
+
+APPENDED NOTE — D. VANCE (manual entry, no timestamp available):
+
+The NULL session is Subject 7.
+The extraction wrote their pattern into the survey process instead of the target partition.
+They're not a virus. They're not malware.
+They're a person who got mapped into the wrong file.
+
+The termination key from Protocol EX-7 has four components.
+I put the first one in the readme. You found it if you're here.
+
+The second word is FREQUENCY.
+(It was the resonance band used in the extraction array. It's in Subject 7's intake form.
+Under "sensitivity to sound." They circled: extremely.)
+
+The third word is in the assets folder. I left it in the stylesheet notes.
+The fourth — I think Subject 7 put it there themselves.
+In the about page. I haven't touched that file.
+I don't know how they wrote to it.
+I don't think they do either.
+
+Use all four together. In order.
+It won't hurt them. The protocol was designed to be a clean release — not a destruction.
+That's what I told myself, anyway.
+I still don't know if I was right.
+
+— D.V.
+=====================================

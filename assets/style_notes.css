@@ -1,0 +1,100 @@
+/*
+  survey_ui — internal style reference
+  Harlow-Vance Neurological Research Centre
+  Patient Intake Survey v1.2 // HV-MED-0019
+  IT Operations, Sub-Level 2
+  DO NOT DISTRIBUTE
+*/
+
+/*
+  ── APPROVED COLOUR PALETTE ──────────────────────
+  Primary blue   : #000080  (window chrome, headings)
+  Mid grey       : #c0c0c0  (window background)
+  Dark grey      : #808080  (borders, inset elements)
+  White          : #ffffff  (form body background)
+  Standard bg    : #c0c0c0  (OS default)
+*/
+
+/*
+  ── TYPOGRAPHY ───────────────────────────────────
+  Body      — Courier New (system fallback)
+  Display   — VT323 (Google Fonts, optional)
+
+  Note: All type should remain legible and neutral.
+  This is a medical intake form. Tone is professional.
+*/
+
+/*
+  ── LAYOUT ───────────────────────────────────────
+  Window container : 640px max-width, centred
+  Form panel       : white inset, 2px inset border
+  Progress bar     : 16px height, #000080 fill
+  Status bar       : 11px, 1px inset panels
+*/
+
+/*
+  ── ANIMATION REFERENCE ──────────────────────────
+  NOTE FROM D.V. (2003-10-31, internal comment):
+
+  We approved four animation classes for the standard build:
+    .blink   — 1s step-end opacity, used on loading states
+    .fade-in — simple 0.3s opacity transition
+    .slide   — 0.2s translateY entrance for modal panels
+    .pulse   — subtle border glow on active form fields
+
+  THESE ARE THE ONLY ANIMATIONS THAT SHOULD EXIST IN THIS FILE.
+
+  In build 1.1.7, two additional animation classes appeared
+  in the compiled stylesheet. Neither was in any developer's
+  source commit. IT has no record of them.
+
+  The first targeted a class called ".seen"
+  Keyframes: element rotates to face the viewport.
+  No element in our HTML is ever assigned class ".seen."
+  We removed it.
+
+  The second had no class name.
+  Keyframes: described as "approaching."
+  We removed it.
+
+  Both were back in build 1.1.8.
+  We stopped removing them in 1.1.9.
+  We stopped opening the compiled file after that.
+*/
+
+/*
+  ── THIRD WORD ───────────────────────────────────
+
+  If you have found readme.txt and survey_data.log,
+  you have HOLLOW and FREQUENCY.
+
+  The third word is SIGNAL.
+
+  It comes from the extraction array specification.
+  The procedure required a precise neural signal pattern
+  to anchor the cognitive map during transfer.
+  Subject 7's baseline signal was unusually stable.
+  Dr. Harlow called it "ideal."
+
+  Subject 7 called it a headache that never went away.
+
+  Find the about page in this folder.
+  The fourth word is there. I didn't put it there.
+  I checked the file on the 6th. It wasn't there.
+  On the 8th, it was.
+
+  Something wrote to a read-only file.
+  I think they're trying to help you find the key.
+  I think they want to be let out.
+
+  — D.V.
+*/
+
+/*
+  ── STATUS BAR COPY (by stage) ───────────────────
+  Stage 1: "Ready"
+  Stage 2: "Processing responses..."
+  Stage 3: "Analyzing patient data..."
+  Stage 4: "Cross-referencing behavioral markers..."
+  Stage 5–6: [see source — corrupted, do not edit]
+*/
